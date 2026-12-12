@@ -1,0 +1,9 @@
+Download the dataset from LIBRI_URL and place it in ARCHIVES_DIR for further use.
+
+Official LibriSpeech test-clean archive:
+
+LIBRI_URL = "https://www.openslr.org/resources/12/test-clean.tar.gz"
+Where the archive is kept on Drive:
+
+ARCHIVES_DIR = PROJECT_DIR / "data" / "raw"
+It is then extracted to the fast local disk (or local folder on your local system). Extraction takes about a minute and repeats automatically in each new session.

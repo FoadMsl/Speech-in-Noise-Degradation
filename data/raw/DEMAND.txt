@@ -1,0 +1,16 @@
+Download the dataset from DEMAND_URL and place it in ARCHIVES_DIR for further use.
+
+DEMAND download address pattern:
+
+DEMAND_URL = "https://zenodo.org/records/1227121/files/"
+Masker name:
+
+DKITCHEN: inside a kitchen during food preparation
+OOFFICE: office space
+STRAFFIC: busy street
+TMETRO: metro / subway
+Each DEMAND zip holds 16 microphone channels; we keep only channel 1 (300 s, 16 kHz) and store that small file on Drive.
+
+Where the archive is kept on Drive:
+
+ARCHIVES_DIR = PROJECT_DIR / "data" / "raw"
